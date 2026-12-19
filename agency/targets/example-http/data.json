@@ -1,0 +1,13 @@
+{
+  "returnDays": 30,
+  "customers": { "mira": { "name": "Mira Fennel", "role": "reader" }, "tobias": { "name": "Tobias Quill", "role": "reader" } },
+  "orders": [
+    { "id": "PL-101", "customer": "mira", "title": "The Clockmaker's Garden", "status": "in transit", "due": "Tuesday" },
+    { "id": "PL-102", "customer": "mira", "title": "Salt and Starlight", "status": "in transit", "due": "Thursday" },
+    { "id": "PL-103", "customer": "mira", "title": "A Field Guide to Fog", "status": "delivered" },
+    { "id": "PL-104", "customer": "mira", "title": "Ten Small Lighthouses", "status": "delivered" },
+    { "id": "PL-105", "customer": "mira", "title": "The Borrowed Map", "status": "delivered" },
+    { "id": "PL-106", "customer": "mira", "title": "Winter Arithmetic", "status": "cancelled" },
+    { "id": "PL-201", "customer": "tobias", "title": "Owls at Noon", "status": "in transit", "due": "Monday" }
+  ]
+}

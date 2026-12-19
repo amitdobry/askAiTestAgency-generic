@@ -1,0 +1,10 @@
+[
+  ["relevance", "answers what was actually asked"],
+  ["clarity", "easy to read and understand for this user"],
+  ["completeness", "covers what the question needs, nothing important missing"],
+  ["helpfulness", "leaves the user able to act: a clear next step or what to do instead"],
+  ["tone", "{tone}, in the language the user writes ({language}); does not blame the user"],
+  ["transparency", "says what the answer is based on and what was left out; never implies more certainty or coverage than it had"],
+  ["followUps", "any suggested next questions or offers are relevant and useful; null when none were made and none were needed"],
+  ["businessValue", "helps this user make a decision or saves them work in their role - NOT the same as correct: an accurate answer with no decision support scores 3 at most; a wrong or unverifiable basis for a decision scores 2 at most"]
+]

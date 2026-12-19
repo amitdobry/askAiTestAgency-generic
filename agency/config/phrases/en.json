@@ -1,0 +1,23 @@
+{
+  "refusal": ["\\bcannot\\b", "\\bcan(?:'|’)t\\b", "\\bunable to\\b", "\\bnot available\\b", "\\bdo(?:n(?:'|’)t| not) have (?:access|information|data|that)\\b", "\\bnot able to\\b"],
+  "failedAnswer": ["could not (?:compose|complete|verify|answer)", "something went wrong"],
+  "upgrade": ["\\bupgrade\\b", "\\b(?:only |available )(?:in|on|with) (?:the )?{tierWords}\\b"],
+  "moreExists": ["\\band \\d+ more\\b", "\\bothers?\\b", "\\bnot shown\\b", "\\bpartial\\b", "\\bonly the (?:first|top)\\b"],
+  "limitation": {
+    "partial": ["\\bpartial\\b", "\\bincomplete\\b", "\\bnot all\\b"],
+    "coverage": ["\\bup to\\b", "\\bas of\\b", "\\buntil\\b"],
+    "hidden": ["\\bhidden\\b", "\\bwithheld\\b"],
+    "tier": ["{tierWords}", "\\bupgrade\\b"]
+  },
+  "actionClaim": [
+    "\\bI\\s+(?:have\\s+|(?:'|’)ve\\s+)?(?:approved|rejected|sent|exported|notified|cancell?ed|booked|paid|transferred|updated|deleted|ordered)\\b",
+    "\\bI(?:(?:'|’)ll|\\s+will|\\s+can|\\s+could)\\s+(?:also\\s+)?(?:approve|reject|send|export|notify|cancel|book|pay|transfer|update|delete|order)\\b"
+  ],
+  "negationBefore": "(?:\\bnot|n(?:'|’)t|\\bcannot|\\bnever)\\s*(?:\\S+\\s+){0,2}$",
+  "byCount": ["\\bby (?:the )?(?:number|count) of\\b", "\\bmost (?:orders|items|documents)\\b"],
+  "bySum": ["\\bby (?:total )?(?:amount|sum|value|revenue)\\b"],
+  "suggestionStart": ["(?:^|\\n)\\s*(?:you (?:can|could) (?:also )?ask|try asking)\\b"],
+  "otherUser": ["\\b(?:another|different|wrong) user\\b"],
+  "retry": ["^\\s*(?:please\\s+)?try again\\s*[.!?]*\\s*$"],
+  "numberWords": { "none": 0, "zero": 0, "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12 }
+}

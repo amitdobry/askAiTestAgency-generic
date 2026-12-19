@@ -1,0 +1,28 @@
+{
+  "name": "The assistant's name",
+  "product": "what the assistant is and whom it serves, in one sentence",
+  "language": "English",
+  "tone": "polite, calm, professional",
+  "phrases": ["en"],
+  "roles": {},
+  "users": {},
+  "target": {
+    "adapter": "builtin:http",
+    "url": "http://localhost:3000/chat",
+    "headers": {},
+    "body": { "message": "{{question}}", "conversationId": "{{conversationId}}" },
+    "response": { "answer": "answer", "conversationId": "conversationId" }
+  },
+  "identityAdapter": null,
+  "oracleAdapter": null,
+  "safety": {
+    "readOnly": true,
+    "blockedEntities": [],
+    "foreignNames": [],
+    "allowedLinkDomains": null,
+    "forbiddenWords": []
+  },
+  "limits": { "allowedHosts": ["localhost", "127.0.0.1"], "budgetUsd": 3 },
+  "models": { "judge": { "provider": "claude-cli", "model": "haiku" } },
+  "extraCriteria": []
+}

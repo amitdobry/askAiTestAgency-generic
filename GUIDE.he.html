@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מדריך קצר: סוכנות הבדיקות לבוטים</title>
+<style>
+:root{--ink:#2b1b4d;--soft:#5d4f7c;--paper:#fff8ec;--pink:#ff5d8f;--orange:#ff9f1c;--teal:#12b5a6;--blue:#3a86ff;--violet:#7b2ff7;--yellow:#ffd84d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Segoe UI",Rubik,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+header{background:linear-gradient(120deg,#5b1fd1,#c02a86 60%,#d9480f);color:#fff;padding:54px 0 92px;clip-path:ellipse(120% 100% at 50% 0)}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+header p{font-size:20px;margin:0;max-width:34em}
+section{margin:46px 0}h2{font-size:29px;margin:0 0 16px;line-height:1.25}h3{margin:0 0 4px;font-size:19px}p{margin:0 0 10px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(205px,1fr))}
+.two{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 6px 0 var(--c,var(--violet));border:2px solid var(--c,var(--violet));min-width:0}
+.card p:last-child{margin:0}.emoji{font-size:40px;line-height:1.1;display:block;margin-bottom:8px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:14px;background:#fff;border-radius:18px;padding:14px 16px;align-items:start}
+.steps li::before{content:counter(s);width:48px;height:48px;border-radius:50%;background:var(--c);color:var(--t,#fff);font-weight:800;font-size:22px;display:grid;place-items:center}
+pre{direction:ltr;text-align:left;background:var(--ink);color:#fff;border-radius:14px;padding:13px 16px;margin:8px 0;overflow-x:auto;font:15px/1.6 Consolas,ui-monospace,monospace}
+code{direction:ltr;unicode-bidi:isolate;background:#efe6ff;border-radius:6px;padding:1px 6px;font:15px Consolas,ui-monospace,monospace;overflow-wrap:anywhere}
+.say{background:#e3fbf7;border-radius:18px 18px 4px 18px;padding:10px 15px;margin:8px 0;width:fit-content;max-width:100%}
+.tag{display:inline-block;direction:ltr;font-weight:800;border-radius:99px;padding:3px 13px;margin-bottom:8px;color:#fff}
+.band{background:var(--yellow);border-radius:26px;padding:26px 24px}.band ul{margin:0;padding-inline-start:22px}.band li{margin:7px 0}
+footer{padding:8px 0 44px;color:var(--soft)}
+</style></head><body>
+<header><div class="wrap"><h1>🎭 שלחו דמות לדבר עם הבוט שלכם</h1>
+<p>הסקיל ממציא איתכם דמות, מנהל שיחה עם הבוט, נותן ציון לכל תשובה ומוציא דוח אחד ברור.</p></div></header>
+<main class="wrap">
+
+<section style="margin-top:20px"><h2>ארבעה סוכנים, תפקיד אחד לכל אחד</h2><div class="grid">
+<div class="card" style="--c:var(--pink)"><span class="emoji">🧒</span><h3>השחקן</h3><p>הדמות: ילד משועמם, סבא חסר סבלנות, רואת חשבון חשדנית.</p></div>
+<div class="card" style="--c:var(--blue)"><span class="emoji">📡</span><h3>האופרטור</h3><p>מתחבר לבוט, שולח, מחכה ורושם תשובות וזמנים.</p></div>
+<div class="card" style="--c:var(--orange)"><span class="emoji">⚖️</span><h3>השופט</h3><p>בודק כל תשובה ונותן ציונים עם נימוק.</p></div>
+<div class="card" style="--c:var(--teal)"><span class="emoji">📰</span><h3>הכתב</h3><p>מסכם מה עבד, מה נשבר ומה כדאי לשפר.</p></div>
+</div></section>
+
+<section><h2>🚀 התקנה וניסיון ראשון</h2><ol class="steps">
+<li style="--c:var(--pink)"><div><h3>מחלצים את ה-ZIP</h3><p>לתיקייה <code>.claude/skills</code> שבתיקיית המשתמש. צריך Claude Code מחובר ו-Node 20 ומעלה.</p></div></li>
+<li style="--c:var(--orange);--t:var(--ink)"><div style="min-width:0"><h3>מריצים את הדוגמה</h3><pre>cd askAiTestAgency-generic/agency
+node run.js demo</pre><p>זו חנות ספרים מומצאת עם טעות אחת שנשתלה בכוונה. כישלון אחד בדוח הוא בדיוק מה שצריך לקרות.</p></div></li>
+<li style="--c:var(--teal)"><div><h3>פותחים את הדוח</h3><p>השורה האחרונה בפלט היא הכתובת שלו. פותחים בדפדפן.</p></div></li>
+</ol></section>
+
+<section><h2>💬 בודקים את הבוט שלכם</h2>
+<p>כותבים ל-Claude Code, במילים שלכם:</p>
+<div class="say"><code>/askAiTestAgency-generic</code> תבדוק את הבוט שלי עם סבא בן 78 ששונא להקליד</div>
+<ol class="steps" style="margin-top:16px">
+<li style="--c:var(--violet)"><div><h3>עונים על כמה שאלות</h3><p>איזה בוט, איך מגיעים אליו, מי הדמות ומה חשוב לבדוק.</p></div></li>
+<li style="--c:var(--blue)"><div><h3>מאשרים את המבחן</h3><p>Claude מציג את הדמות, את השאלות ואת מה שלא ייבדק. שום דבר לא רץ לפני שאמרתם כן.</p></div></li>
+<li style="--c:var(--pink)"><div><h3>מקבלים דוח</h3><p>מתקנים את הבוט ומריצים שוב את אותו מבחן. כל ההרצות נשמרות זו לצד זו.</p></div></li>
+</ol></section>
+
+<section><h2>🎲 שתי דרכים לשחק</h2><div class="grid two">
+<div class="card" style="--c:var(--blue)"><h3>📋 שאלות קבועות</h3><p>נכתבות מראש וחוזרות על עצמן. מתאים לבדוק אם תיקון באמת עזר.</p></div>
+<div class="card" style="--c:var(--pink)"><h3>🎭 אלתור</h3><p>הדמות קוראת כל תשובה ומחליטה מה להגיד. מתאים לגלות בעיות שלא חשבתם עליהן.</p></div>
+</div></section>
+
+<section><h2>📱 הבוט יושב בוואטסאפ?</h2><div class="grid two">
+<div class="card" style="--c:var(--teal)"><h3>הדרך הפשוטה</h3><p>מתכתבים עם הבוט מטלפון אחר, מייצאים את השיחה בלי מדיה ונותנים ל-Claude את הקובץ. הוא ישפוט אותה. באלתור, Claude נותן בכל פעם את השורה הבאה לשלוח.</p></div>
+<div class="card" style="--c:var(--orange)"><h3>הדרך האוטומטית</h3><p>פותחים לבוט כתובת בדיקה פרטית שמפעילה את אותו מנגנון בלי וואטסאפ. מכאן הכול רץ לבד.</p></div>
+</div></section>
+
+<section><h2>🔍 איך קוראים את הדוח</h2><div class="grid">
+<div class="card" style="--c:#1f7a4d"><span class="tag" style="background:#1f7a4d">PASS</span><p>אף בדיקה לא נכשלה. זה לא אומר שהתשובה טובה, אז מציצים גם בציונים.</p></div>
+<div class="card" style="--c:#c4262e"><span class="tag" style="background:#c4262e">FAIL</span><p>בדיקה נכשלה: מספר שגוי, שם שדלף או הבטחה לפעולה.</p></div>
+<div class="card" style="--c:#9a5b00"><span class="tag" style="background:#9a5b00">INCONCLUSIVE</span><p>צריך שאדם יסתכל ויחליט.</p></div>
+<div class="card" style="--c:#5d4f7c"><span class="tag" style="background:#5d4f7c">BLOCKED</span><p>לא התקבלה תשובה מהבוט.</p></div>
+</div><p style="margin-top:18px">הציונים מ-1 עד 5 הם דעה של מודל, עם נימוק. <b>דיוק של נתונים נבדק רק אם נתתם את התוצאה הנכונה</b> או מקור לבדוק מולו. מה שלא נבדק כתוב בראש הדוח.</p></section>
+
+<section class="band"><h2>💡 לפני שמתחילים</h2><ul>
+<li>בודקים עם לקוחות מומצאים. השיחה נשלחת למודל ששופט.</li>
+<li>סיסמאות ומפתחות לא כותבים בקבצים ולא בצ'אט.</li>
+<li>התיקייה <code>out</code> מכילה שיחות מלאות, אז לא מפרסמים אותה.</li>
+<li>אפשר לבחור מודל אחר כשופט ולהוסיף קריטריונים משלכם.</li>
+</ul></section>
+</main>
+<footer class="wrap">רוצים לחבר בוט חדש או לראות את כל ההגדרות? הכול בקובץ <code>README.md</code>. רשימת הפקודות: <code>node run.js help</code></footer>
+</body></html>

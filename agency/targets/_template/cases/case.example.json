@@ -1,0 +1,12 @@
+{
+  "id": "CASE-001",
+  "title": "A short name for the scene",
+  "question": "What do we want to find out?",
+  "user": null,
+  "persona": { "who": "who the character is", "style": "how they write", "smart": "how sharp they are", "language": "English" },
+  "hypotheses": [{ "id": "H1", "text": "what we expect to happen" }],
+  "mission": {
+    "mode": "scripted",
+    "steps": [{ "text": "the first question", "hypotheses": ["H1"], "expect": {} }]
+  }
+}

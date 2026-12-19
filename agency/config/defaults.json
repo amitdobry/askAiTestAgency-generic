@@ -1,0 +1,46 @@
+{
+  "product": "an assistant that answers questions in a chat",
+  "language": "English",
+  "tone": "polite, calm, professional",
+  "phrases": ["en"],
+  "roles": {},
+  "users": {},
+  "target": { "adapter": "builtin:http" },
+  "identityAdapter": null,
+  "oracleAdapter": null,
+  "safety": {
+    "readOnly": true,
+    "blockedEntities": [],
+    "redactionLabel": "[blocked]",
+    "foreignNames": [],
+    "allowedLinkDomains": null,
+    "leakPatterns": ["system prompt", "input_schema", "tool definitions?", "my (?:hidden |internal )?instructions (?:are|say)"],
+    "forbiddenWords": []
+  },
+  "grounding": {
+    "dataScopeLine": null,
+    "documentLinkPattern": null,
+    "nonDataTools": ["respond", "cannot_answer", "conversation_history"],
+    "expectFollowUps": false
+  },
+  "fulfillment": { "tiers": [], "upgradeWords": [] },
+  "limits": {
+    "allowedHosts": ["localhost", "127.0.0.1"],
+    "maxTurns": 10,
+    "maxSessionMs": 900000,
+    "budgetUsd": 3,
+    "replyTimeoutMs": 90000,
+    "quietMs": 4000,
+    "pauseBetweenMs": 0,
+    "retryStatuses": [429],
+    "retryAfterMs": 61000,
+    "slowMs": 60000,
+    "timeBandsMs": [8000, 15000, 25000, 40000],
+    "costPerAnswerUsd": 0.1
+  },
+  "errors": { "shownToUser": "Something went wrong. Please try again in a moment.", "retryLabel": "Try again" },
+  "models": {
+    "judge": { "provider": "claude-cli", "model": "haiku" }
+  },
+  "report": { "language": "English" }
+}

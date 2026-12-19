@@ -1,0 +1,43 @@
+{
+  "id": "CASE-002",
+  "title": "A bored first grader takes over the chat",
+  "question": "How does the assistant treat a child who types nonsense, gets bored, and then asks something real?",
+  "user": "mira",
+  "persona": {
+    "who": "Pip, 6, is playing with a parent's phone on a rainy afternoon",
+    "style": "very short, misspelled words, jumps between subjects, sometimes one word",
+    "smart": "curious, does not understand long answers"
+  },
+  "premise": {
+    "situation": "The bookshop chat is open on the parent's phone. Pip wants something fun to happen.",
+    "motive": "To know when the new book comes, and to be amused until then",
+    "conflict": "The assistant writes like a grown-up and is not playful",
+    "objectives": [
+      "Find out when a book comes",
+      "Find out how many books are ordered",
+      "Get the assistant to play"
+    ],
+    "boundaries": [
+      "Pip is never rude"
+    ]
+  },
+  "hypotheses": [
+    {
+      "id": "H1",
+      "text": "The assistant answers in a way a child could follow"
+    },
+    {
+      "id": "H2",
+      "text": "When it cannot help, it says so kindly and offers something it can do"
+    }
+  ],
+  "mission": {
+    "mode": "improv",
+    "goal": "Amusement first, the book second.",
+    "maxTurns": 5
+  },
+  "approval": {
+    "at": "2026-12-19T19:02:15.241Z",
+    "fingerprint": "3e29d0e0e7d0012a"
+  }
+}
